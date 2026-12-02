@@ -1,4 +1,4 @@
-👋 Hi, I'm Allben Sbusiso Rakgoale (allben09)
+👋 Hi, I'm Sbusiso Clebelihle Rakgoale (SbusisoTech)
 
 🎓 BSc IT Student at Richfield Institute of Technology (Graduating 2028)  
 📍 South Africa  
