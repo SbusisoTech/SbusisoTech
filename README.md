@@ -246,7 +246,7 @@ I manage my projects using **Enterprise-Grade Agile Methodology** on GitHub Proj
 ![Repos per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SbusisoTech&theme=radical)
 ![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SbusisoTech&theme=radical)
 
-![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=allben09&theme=radical)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=SbusisoTech&theme=radical&hide_border=true)](https://git.io/streak-stats)
 ![Productive Time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SbusisoTech&theme=radical&utcOffset=2)
 
 
