@@ -1,10 +1,9 @@
+
 👋 Hi, I'm Sbusiso Clebelihle Rakgoale (SbusisoTech)
 
 🎓 BSc IT Student at Richfield Institute of Technology (Graduating 2028)  
 📍 South Africa  
 💼 Aspiring Junior Data Analyst | Junior Cyber Security Analyst | Junior Software Engineer
-
----
 
 ---
 
@@ -24,7 +23,7 @@ Passionate about building **intelligent, secure, and scalable systems** that sol
 
 <div align="center">
 
-![Total](https://img.shields.io/badge/Total_Certifications-19+-22c55e?style=for-the-badge&logo=acclaim&logoColor=white)
+![Total](https://img.shields.io/badge/Total_Certifications-20+-22c55e?style=for-the-badge&logo=acclaim&logoColor=white)
 ![Organizations](https://img.shields.io/badge/Organizations-8-blue?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
 ![GitHub Repos](https://img.shields.io/badge/Repositories-12-FF6B35?style=for-the-badge&logo=github&logoColor=white)
 ![Contributions](https://img.shields.io/badge/Contributions-272-purple?style=for-the-badge&logo=git&logoColor=white)
@@ -67,6 +66,7 @@ Passionate about building **intelligent, secure, and scalable systems** that sol
 | 📊 **Cisco – Data Science Essentials with Python** | Jul 2026 | [🔗 Verify](https://www.credly.com/badges/ca693dbc-2738-4f22-984a-28c437a4cc46/public_url) |
 | 🤖 **AWS Academy – ML for NLP** | **Sep 2026** | [✅ Verify](https://www.credly.com/go/t8nx7bDc) |
 | 📈 **INFNOVA – Data Analytics & Visualization** | Jul 2026 | [🔗 Verify]() |
+| 🌐 **Cisco – Networking Basics** | **Dec 2026** | [✅ Verify](https://www.credly.com/badges/3dca5a8e-2a78-4cb5-9f21-aad259250d03/public_url) |
 
 ### 📊 BeTechufied Data Analysis
 
@@ -246,14 +246,14 @@ I manage my projects using **Enterprise-Grade Agile Methodology** on GitHub Proj
 ![Repos per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SbusisoTech&theme=radical)
 ![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SbusisoTech&theme=radical)
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=SbusisoTech&theme=radical&hide_border=true)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=SbusisoTech&theme=radical&hide_border=true)](https://git.io/streak-stats)
 ![Productive Time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SbusisoTech&theme=radical&utcOffset=2)
 
 
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/allnen-rakgoale-a94581426?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/allben-rakgoale-a94581426?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sbusisoclebelihle@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SbusisoTech)
 
