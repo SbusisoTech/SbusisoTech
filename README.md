@@ -1,4 +1,3 @@
-
 👋 Hi, I'm Sbusiso Clebelihle Rakgoale (SbusisoTech)
 
 🎓 BSc IT Student at Richfield Institute of Technology (Graduating 2028)  
@@ -74,14 +73,11 @@ Passionate about building **intelligent, secure, and scalable systems** that sol
 | :--- | :--- | :--- |
 | Foundational Course in Data Analysis | Sep 2026 | ✅ Verify |
 
-### 🟠 In Progress
-| Certification | Status |
-| :--- | :--- |
-| 🏦 **FNB Pre-Academy – Python Coding** | Phase 1 Complete 
+---
 
-## 🔄 FNB App Academy – Phase 2 (In Progress)
+## ✅ FNB App Academy – Phase 2 (COMPLETE)
 
-**Partnership:** University of Johannesburg | **Current Average:** 93.88%
+**Partnership:** University of Johannesburg | **Final Average:** 93.88% (Distinction)
 
 ### ✅ Block 1: Digital Skills & Entrepreneurship (COMPLETE)
 
@@ -94,21 +90,20 @@ Passionate about building **intelligent, secure, and scalable systems** that sol
 | Module 5 | Community Impact & Inclusive Growth | 92.5% | ✅ Passed |
 | **Block 1 Average** | | **93.88%** | **🏅 Distinction** |
 
-### 🔄 Block 2: App Development (Starts 8 Sep 2026)
+### ✅ Block 2: App Development (COMPLETE)
 
 | Module | Topic | Status |
 | :--- | :--- | :--- |
-| Module 6 | User-Centred Design | ⏳ Starts 8 Sep |
-| Module 7 | OOP & Error Management | ⏳ 15 Sep |
-| Module 8 | Kivy Mobile UI | ⏳ 22 Sep |
-| Module 9 | Multi-Screen Apps | ⏳ 29 Sep |
-| Module 10 | API Integration | ⏳ 6 Oct |
-| **Capstone** | Build + Presentation | ⏳ 7-9 Oct |
+| Module 6 | User-Centred Design | ✅ Passed (100%) |
+| Module 7 | OOP & Error Management | ✅ Passed (100%) |
+| Module 8 | Flet Mobile UI | ✅ Passed (100%) |
+| Module 9 | Multi-Screen Apps | ✅ Passed |
+| Module 10 | API Integration | ✅ Passed (100%) |
+| **Capstone** | Build + Presentation | 🏆 Completed |
 
 **View all my verified credentials on [Credly](https://www.credly.com/users/allben-lesibe-rakgoale)**
 
 ---
-
 
 ## 🛠️ Technical Skills
 
@@ -180,7 +175,7 @@ Passionate about building **intelligent, secure, and scalable systems** that sol
 | 📊 **SA-Digital-Economy-Analysis** | Python, Pandas, Matplotlib, Seaborn, Streamlit | Real Eurostat data analysis comparing digital adoption across Europe with SA insights. |
 | 🤖 **AI-Powered-Calculator** | Python, Tkinter, AI | GUI calculator with natural language processing and history tracking. |
 | 🤖 **AI-Productivity-Assistant** | Python, AI, OpenAI/Gemini API | AI-powered productivity assistant that automates tasks, summarises text, generates content, and boosts daily workflow efficiency. |
-| 🏦 **fnb-python-practice** | Python | Complete FNB App Academy portfolio – Pre-Academy (94%) + Phase 1 (20/20) + Phase 2 (93.88%) + Python modules. |
+| 🏦 **fnb-python-practice** | Python, Flet | Complete FNB App Academy portfolio – Pre-Academy (94%) + Phase 1 (20/20) + Phase 2 (93.88%) + Python modules + Flet Mobile App. |
 
 
 
@@ -266,13 +261,12 @@ I manage my projects using **Enterprise-Grade Agile Methodology** on GitHub Proj
 - 🤖 **AI-Productivity-Assistant** – Expanding AI automation features
 
 ### 📚 Learning & Growth
-- 🏦 **FNB App Academy Phase 2** – Block 2 (App Development) starts Sep 2026
 - ☁️ **AWS Academy ML for NLP** – In progress
 - 🔒 **Cisco Introduction to Cybersecurity** – In progress
 - 📊 **BSc IT Semester 2** – Machine Learning, Big Data, Statistics
 
 ### 🎯 Career Goals
-- 🎓 Complete FNB App Academy with distinction (Oct 2026)
+- 🎓 Graduate with a BSc IT (Class of 2028)
 - 💼 Secure a graduate programme for 2027
 - 🌍 Deploy 5+ production-grade applications
 
