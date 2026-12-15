@@ -24,12 +24,12 @@ Passionate about building **intelligent, secure, and scalable systems** that sol
 
 <div align="center">
 
-![Total](https://img.shields.io/badge/Total_Certifications-20+-22c55e?style=for-the-badge&logo=acclaim&logoColor=white)
-![Organizations](https://img.shields.io/badge/Organizations-8-blue?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
+![Total](https://img.shields.io/badge/Total_Certifications-20+-22+c55e?style=for-the-badge&logo=acclaim&logoColor=white)
+![Organizations](https://img.shields.io/badge/Organizations-9-blue?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
 ![GitHub Repos](https://img.shields.io/badge/Repositories-12-FF6B35?style=for-the-badge&logo=github&logoColor=white)
 ![Contributions](https://img.shields.io/badge/Contributions-272-purple?style=for-the-badge&logo=git&logoColor=white)
 
-**Google** · **IBM** · **AWS** · **Cisco** · **FNB** · **INFNOVA** · **BeTechified** · **CAPACITI**
+**Google** · **IBM** · **AWS** · **Cisco** · **FNB** · **INFNOVA** · **BeTechified** · **CAPACITI** · **UJ JBS**
 
 </div>
 
@@ -37,7 +37,7 @@ Passionate about building **intelligent, secure, and scalable systems** that sol
 ## 🏆 Certifications
 ---
 
-### 🤖 Google (Coursera) – AI Essentials Specialization
+### 🤖 Google (Coursera) – AI Essentials Specialization (6 Certifications)
 
 | Certification | Issued | Badge |
 | :--- | :--- | :--- |
@@ -60,7 +60,7 @@ Passionate about building **intelligent, secure, and scalable systems** that sol
 | 🔥 **Getting Started With Generative AI** | Aug 2026 | [🔗 Verify](https://www.credly.com/badges/534f0e62-c798-48b7-ae3b-bc93599046df/public_url) |
 | 🤖 **IBM – Make Agentic AI Work for You** | Aug 2026 | [🔗 Verify](https://www.credly.com/badges/ce7c87e9-8491-48ea-a1ab-1192c640e63a/public_url) |
 
-### 🟡 Cloud & Infrastructure
+### 🟡 Cloud & Infrastructure (5 Certifications)
 | Certification | Issued | Badge |
 | :--- | :--- | :--- |
 | ☁️ **AWS Academy – Cloud Foundations** | Jul 2026 | [🔗 Verify](https://www.credly.com/go/DNM6LH1B) |
@@ -69,7 +69,7 @@ Passionate about building **intelligent, secure, and scalable systems** that sol
 | 📈 **INFNOVA – Data Analytics & Visualization** | Jul 2026 | [🔗 Verify]() |
 | 🌐 **Cisco – Networking Basics** | **Dec 2026** | [✅ Verify](https://www.credly.com/badges/3dca5a8e-2a78-4cb5-9f21-aad259250d03/public_url) |
 
-### 📊 BeTechufied Data Analysis
+### 📊 BeTechufied Data Analysis (Certification)
 
 | Certification | Issued | Badge |
 | :--- | :--- | :--- |
@@ -103,7 +103,7 @@ Passionate about building **intelligent, secure, and scalable systems** that sol
 | Module 10 | API Integration | ✅ Passed (100%) |
 | **Capstone** | Build + Presentation | 🏆 Completed |
 
-### 🎓 University of Johannesburg – Johannesburg Business School (JBS)
+### 🎓 University of Johannesburg – JohJBesburg Business School (Certification)
 
 | Certification | Issuer / Details | Issued | Badge |
 | :--- | :--- | :--- | :--- |
