@@ -250,30 +250,4 @@ I manage my projects using **Enterprise-Grade Agile Methodology** on GitHub Proj
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/allben-rakgoale-a94581426?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sbusisoclebelihle@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SbusisoTech)
-
----
-## 🎯 Current Focus
-
-### 🔥 Active Development
-- 🌍 **Communi-Connect Umbrella** – Deploying Django website to AWS for real-world impact
-- 🚗 **Car Price Prediction** – Maintaining live ML app with 98% accuracy
-- 🤖 **AI-Productivity-Assistant** – Expanding AI automation features
-
-### 📚 Learning & Growth
-- ☁️ **AWS Academy ML for NLP** – In progress
-- 🔒 **Cisco Introduction to Cybersecurity** – In progress
-- 📊 **BSc IT Semester 2** – Machine Learning, Big Data, Statistics
-
-### 🎯 Career Goals
-- 🎓 Graduate with a BSc IT (Class of 2028)
-- 💼 Secure a graduate programme for 2027
-- 🌍 Deploy 5+ production-grade applications
-
----
-
-> *"Building data-driven solutions for South Africa's future."* 🇿🇦
-
----
-
-⭐ **If you like what you see, feel free to star my repositories!** ⭐
+[![GitHub](htpmenDevelopDevelopmenDeveloDevelopmenDe
