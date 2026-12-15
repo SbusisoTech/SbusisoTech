@@ -277,3 +277,226 @@ I manage my projects using **Enterprise-Grade Agile Methodology** on GitHub Proj
 ---
 
 ⭐ **If you like what you see, feel free to star my repositories!** ⭐
+
+
+👨‍💻 Sbusiso Clebelihle Rakgoale | SbusisoTech
+
+<p align="center">
+  <img src="https://img.shields.io/badge/INFORMATION_TECHNOLOGY-Student-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FOCUS-Software_Engineering-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/INTEREST-Cybersecurity-16A34A?style=for-the-badge" />
+</p><h3 align="center">
+  Building Intelligent Solutions. Securing Digital Systems. Creating Technology for Tomorrow.
+</h3><p align="center">
+  <a href="https://github.com/SbusisoTech">
+    <img src="https://img.shields.io/badge/GitHub-SbusisoTech-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:refallben@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-South_Africa-16A34A?style=for-the-badge" />
+</p>---
+
+👋 About Me
+
+I'm Sbusiso Clebelihle Rakgoale, an aspiring technology professional and Bachelor of Science in Information Technology student at Richfield Institute of Technology, working towards graduating in 2028.
+
+I'm passionate about designing, developing and improving intelligent, secure and scalable technology solutions.
+
+My interests include:
+
+- Artificial Intelligence and Machine Learning
+- Software Engineering and Application Development
+- Data Science and Business Intelligence
+- Cybersecurity and Threat Detection
+- Cloud Computing and Infrastructure
+- Database Design and Management
+- Automation and Generative AI
+
+I enjoy learning through practical projects and applying technology to solve real-world problems.
+
+---
+
+🛠️ Technical Skills & Technologies
+
+Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,sqlite" />
+</p>Frameworks & Libraries
+
+<p>
+  <img src="https://skillicons.dev/icons?i=django,flask,fastapi,react,bootstrap" />
+</p>Data Science & Machine Learning
+
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" />
+  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square" />
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" />
+</p>Cloud, DevOps & Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,githubactions" />
+</p>Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite" />
+</p>---
+
+🚀 Featured Projects
+
+My GitHub repositories showcase practical development work across software engineering, artificial intelligence, data analytics and cybersecurity.
+
+Project| Technologies| Overview
+"Insider Threat Detector" (https://github.com/SbusisoTech/allben-insider-threat-detector)| Python, Scikit-learn, Streamlit, Docker| Machine-learning-based detection of suspicious insider activities and behavioural anomalies.
+"NGFW ML Firewall" (https://github.com/SbusisoTech/allben-ngfw-ml-firewall)| Python, Scikit-learn, Streamlit, Docker| Machine-learning-based network traffic classification and firewall automation.
+"Car Price Prediction" (https://github.com/SbusisoTech/allben-car-price-prediction)| Python, XGBoost, FastAPI, Streamlit| Predictive machine learning application for estimating vehicle prices.
+"Network Analyzer" (https://github.com/SbusisoTech/allben-network-analyzer)| Python, Scapy, Scikit-learn, Streamlit| Network traffic analysis, monitoring and anomaly detection.
+Phishing Email Detector| Python, FastAPI, Transformers, Docker| Machine-learning-based phishing detection and threat intelligence.
+SecureBank| Python, React, SQL, ML| Security-focused banking application with authentication and access controls.
+Communi-Connect Umbrella| Django, Python, PostgreSQL, Docker| Digital platform supporting nonprofit organisations and their operations.
+Student Management System| Flask, SQLAlchemy, JWT, Docker| Student administration system with role-based access and analytics.
+Password Strength Checker| JavaScript, HTML, CSS| Password analysis and strength assessment application.
+SA Digital Economy Analysis| Python, Pandas, Matplotlib, Streamlit| Analysis of digital adoption and economic indicators.
+AI Productivity Assistant| Python, AI APIs| AI-powered productivity and automation assistant.
+
+Explore my repositories:
+https://github.com/SbusisoTech?tab=repositories
+
+---
+
+🌐 Live Deployments
+
+Application| Platform| Link
+Car Price Predictor| Streamlit Cloud| "Launch Application" (https://allben-car-price-prediction.streamlit.app)
+Network Analyzer| Streamlit Cloud| "Launch Application" (https://allben-network-analyzer.streamlit.app)
+
+Additional applications are undergoing development and deployment. Their status will be updated when they become available.
+
+---
+
+🏆 Certifications & Professional Development
+
+I continuously develop my technical knowledge through structured training, professional development and practical learning.
+
+Google – Coursera
+
+- Google AI Essentials Specialization
+- Introduction to AI
+- Maximize Productivity with AI Tools
+- Discover the Art of Prompting
+- Use AI Responsibly
+- Stay Ahead of the AI Curve
+
+IBM SkillsBuild
+
+- Enterprise Design Thinking Practitioner
+- AI Literacy
+- Generative AI Essentials: Using LLMs with Data
+- Getting Started with Artificial Intelligence
+- Getting Started with Generative AI
+- IBM – Make Agentic AI Work for You
+
+AWS Academy & Cisco
+
+- AWS Academy – Cloud Foundations
+- AWS Academy – Machine Learning for NLP
+- Cisco – Data Science Essentials with Python
+- Cisco – Networking Basics
+
+Other Professional Training
+
+- INFINOVA – Data Analytics & Visualization
+- BeTechified – Foundational Course in Data Analysis
+
+Individual credential verification links can be added as they become available.
+
+---
+
+🎓 Education & Achievements
+
+Bachelor of Science in Information Technology
+
+Richfield Institute of Technology
+
+- Current qualification: BSc Information Technology.
+- Expected graduation: 2028.
+- Academic interests: Machine Learning, Big Data and Statistics.
+
+FNB App Academy – Phase 2
+
+University of Johannesburg Partnership
+
+- Final average: 93.88% – Distinction
+- Completed Block 1: Digital Skills & Entrepreneurship.
+- Completed Block 2: App Development.
+- Developed practical skills in user-centred design, object-oriented programming, error management, mobile interfaces and API integration.
+
+Digital Entrepreneurial Development Skills Programme
+
+University of Johannesburg – Johannesburg Business School
+
+Completed December 2026.
+
+---
+
+📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SbusisoTech&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SbusisoTech&layout=compact&theme=tokyonight&hide_border=true" />
+</p><p align="center">
+  <img src="https://streak-stats.demolab.com?user=SbusisoTech&theme=tokyonight&hide_border=true" />
+</p><p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SbusisoTech&theme=tokyo-night&hide_border=true" />
+</p>---
+
+🎯 Current Focus & Career Development
+
+Active Development
+
+- Improving machine learning models and predictive applications.
+- Developing intelligent cybersecurity solutions.
+- Expanding full-stack application development skills.
+- Improving cloud deployment and infrastructure management.
+
+Learning & Growth
+
+- AWS Academy Machine Learning for NLP.
+- Cisco cybersecurity learning.
+- Machine Learning, Big Data and Statistics.
+- Artificial Intelligence and Generative AI.
+
+Career Goals
+
+- Successfully complete my BSc Information Technology qualification.
+- Secure a graduate programme or technology internship.
+- Develop and deploy more production-ready applications.
+- Continue developing expertise in software engineering, data science and cybersecurity.
+
+---
+
+🤝 Let's Connect
+
+I'm open to learning opportunities, technical collaboration, software development projects and professional networking.
+
+<p align="center">
+  <a href="https://github.com/SbusisoTech">
+    <img src="https://img.shields.io/badge/GitHub-Follow_My_Work-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:refallben@gmail.com">
+    <img src="https://img.shields.io/badge/Email-refallben%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>---
+
+<p align="center">
+  <strong>Building data-driven solutions for South Africa's future.</strong>
+  <br/>
+  <sub>Learn • Build • Innovate • Secure</sub>
+</p><p align="center">
+  ⭐ If you find my work valuable, consider starring my repositories!
+</p>
