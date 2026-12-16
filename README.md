@@ -103,11 +103,22 @@ Passionate about building **intelligent, secure, and scalable systems** that sol
 | Module 10 | API Integration | ✅ Passed (100%) |
 | **Capstone** | Build + Presentation | 🏆 Completed |
 
-### 🎓 University of Johannesburg – JohJBesburg Business School (Certification)
 
-| Certification | Issuer / Details | Issued | Badge |
-| :--- | :--- | :--- | :--- |
-| 🏆 **The App Academy Digital Entrepreneurial Development Skills Programme** | University of Johannesburg – JBS (Centre for Entrepreneurship) in collaboration with Creative Space Media · *3 months fully online* · **Cert No:** `17054404-01-YKA4` | **Dec 2026** | ✅ Verified (UJ SmartVerify) |
+### 🎓 University of Johannesburg – Johannesburg Business School (JBS)
+
+| Certification | Issued | Badge |
+| :--- | :--- | :--- |
+| 🏆 **The App Academy Digital Entrepreneurial Development Skills Programme** *(Centre for Entrepreneurship in collaboration with Creative Space Media · 3 Months Fully Online · Cert No: `17054404-01-YKA4`)* | **Dec 2026** | ✅ Verified (UJ SmartVerify) |
+
+<details>
+<summary>📜 Click to view UJ JBS Certificate of Achievement (Issued to Allben Rakgoale)</summary>
+<br>
+
+[![UJ JBS Certificate](./assets/uj-jbs-cert.jpg)](./assets/uj-jbs-cert.jpg)
+
+</details>
+
+
 
 **View all my verified credentials on [Credly](https://www.credly.com/users/allben-lesibe-rakgoale)**
 
